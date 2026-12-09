@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Achadinhos do Xhaka ⚽</title>
+<meta name="description" content="Os achadinhos da Shopee que eu indico: futebol, suplementos, estilo e mais.">
+<style>
+  :root{--bg:#0b0f0c;--card:#151b17;--line:#243029;--txt:#eef3ef;--mut:#93a39a;--acc:#22c55e;--acc2:#ee4d2d}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
+  header{padding:28px 16px 8px;text-align:center}
+  .avatar{width:72px;height:72px;border-radius:50%;margin:0 auto 10px;display:grid;place-items:center;font-size:36px;background:linear-gradient(135deg,var(--acc),#0f7a3a)}
+  h1{font-size:22px;font-weight:800;letter-spacing:-.3px}
+  .sub{color:var(--mut);font-size:14px;margin-top:4px}
+  .tt{display:inline-block;margin-top:10px;color:var(--acc);font-size:13px;text-decoration:none;font-weight:600}
+  .sticky{position:sticky;top:0;z-index:5;background:linear-gradient(var(--bg) 85%,transparent);padding:12px 16px 10px}
+  .wrap{max-width:960px;margin:0 auto}
+  .search{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 14px}
+  .search:focus-within{border-color:var(--acc)}
+  .search input{flex:1;background:none;border:0;outline:0;color:var(--txt);font-size:16px;padding:13px 0}
+  .search input::placeholder{color:var(--mut)}
+  .chips{display:flex;gap:8px;overflow-x:auto;padding-top:10px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--txt);border-radius:999px;padding:7px 14px;font-size:14px;cursor:pointer}
+  .chip.on{background:var(--acc);border-color:var(--acc);color:#04110a;font-weight:700}
+  main{padding:6px 16px 40px}
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  @media(min-width:640px){.grid{grid-template-columns:repeat(3,1fr)}}
+  @media(min-width:900px){.grid{grid-template-columns:repeat(4,1fr)}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:transform .15s,border-color .15s}
+  .card:hover{transform:translateY(-2px);border-color:var(--acc)}
+  .img{aspect-ratio:1;background:#fff;position:relative}
+  .img img{width:100%;height:100%;object-fit:cover;display:block}
+  .tag{position:absolute;top:8px;left:8px;background:rgba(0,0,0,.72);color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px}
+  .body{padding:10px 11px 12px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .name{font-size:13.5px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .price{font-size:18px;font-weight:800;color:var(--acc)}
+  .sold{font-size:12px;color:var(--mut)}
+  .btn{margin-top:auto;background:var(--acc2);color:#fff;text-align:center;font-weight:700;font-size:14px;border-radius:10px;padding:9px}
+  .empty{text-align:center;color:var(--mut);padding:40px 0;display:none}
+  footer{text-align:center;color:var(--mut);font-size:12px;padding:0 16px 32px;line-height:1.5}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="avatar">⚽</div>
+  <h1>Achadinhos do Xhaka</h1>
+  <p class="sub">Os produtos da Shopee que eu indico 🔥</p>
+  <a class="tt" href="https://www.tiktok.com/@cortesdo.xhaka" target="_blank" rel="noopener">@cortesdo.xhaka no TikTok</a>
+</header>
+
+<div class="sticky">
+  <div class="wrap">
+    <label class="search">
+      <span aria-hidden="true">🔎</span>
+      <input id="q" type="search" placeholder="Pesquisar produto (ex: chuteira, creatina)" autocomplete="off">
+    </label>
+    <div class="chips" id="chips"></div>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty">Nenhum produto encontrado 😕</p>
+</main>
+
+<footer>
+  Links de afiliado: posso receber uma comissão pelas compras, sem custo extra para você.<br>
+  Preços e disponibilidade podem mudar na Shopee.
+</footer>
+
+<script>
+const P = [
+  ["Futebol","Chuteira de Campo Masculina Costurada Reforçada","56,90","8mil+ vendas","https://s.shopee.com.br/1LhyWp7DII","https://down-bs-br.img.susercontent.com/br-11134207-7r98o-m49arm2nsb7l84.webp","chuteira campo trava"],
+  ["Futebol","Chuteira Society / Campo Sintético Costurada Reforçada","55,30","10mil+ vendas","https://s.shopee.com.br/5VXXUTvL2t","https://down-bs-br.img.susercontent.com/br-11134207-7r98o-m53ehgko9nea53.webp","chuteira society grama sintetica"],
+  ["Futebol","Chuteira Society Umbro Kick Original","109,99","322 vendas","https://s.shopee.com.br/8VB93zof3t","https://down-bs-br.img.susercontent.com/sg-11134201-823qw-mozgpkbqjt3j3b.webp","chuteira society umbro"],
+  ["Futebol","Kit Chuteira de Campo + Caneleira + Meião","78,92","867 vendas","https://s.shopee.com.br/8AYIfQXBk4","https://down-bs-br.img.susercontent.com/sg-11134201-825zq-mk2exqkfdx4z4b.webp","chuteira caneleira meiao kit"],
+  ["Futebol","Bola de Futebol Society Penalty 8X Termotec Original","179,90","1mil+ vendas","https://s.shopee.com.br/1LhyWrWsAr","https://down-bs-br.img.susercontent.com/br-11134207-81z1k-mfcnf6wqcp385f.webp","bola penalty society"],
+  ["Futebol","Kit 2 Meiões + Caneleira Infantil/Juvenil","34,90","4mil+ vendas","https://s.shopee.com.br/30qCVvuqQ6","https://down-bs-br.img.susercontent.com/br-11134207-820lz-mp3zs712gemea6.webp","meiao caneleira infantil"],
+  ["Futebol","Mini Bola de Futebol Colorida Infantil","59,99","2mil+ vendas","https://s.shopee.com.br/7fc24VD5qx","https://down-bs-br.img.susercontent.com/br-11134207-7r98o-lv0a1z0d4s65e6.webp","bola mini infantil"],
+  ["Suplementos","Creatina Monohidratada Pura 300g Dark Lab","39,90","100mil+ vendas","https://s.shopee.com.br/5LE7HtpdnZ","https://down-bs-br.img.susercontent.com/br-11134207-820l8-ms0du9lcw8p1d3.webp","creatina dark lab academia"],
+  ["Suplementos","Creatina Monohidratada Pura Refil 1kg Dark Lab","78,90","40mil+ vendas","https://s.shopee.com.br/7fc24Wz5O5","https://down-bs-br.img.susercontent.com/br-11134207-820m6-ms0du9lcp7ut42.webp","creatina 1kg refil dark lab"],
+  ["Suplementos","Kit 2x Creatina Pura Refil 600g Dark Lab","78,90","3mil+ vendas","https://s.shopee.com.br/2qWmJeLTP8","https://down-bs-br.img.susercontent.com/br-11134207-820m8-ms2v290t6mfaff.webp","creatina kit dark lab"],
+  ["Suplementos","Whey Protein WPC + Isolado + Hidrolisado + Camiseta","139,43","635 vendas","https://s.shopee.com.br/qlhvxLAnw","https://down-bs-br.img.susercontent.com/br-11134207-81ztc-mjpzzn2mqa6e86.webp","whey proteina academia"],
+  ["Suplementos","Body Whey Protein 900g Body Action","62,99","587 vendas","https://s.shopee.com.br/50bGtcDyMb","https://down-bs-br.img.susercontent.com/sg-11134201-8261d-mj8nz100a51ga5.webp","whey proteina"],
+  ["Estilo","Kit Calças Jeans Masculina Skinny com Elastano","124,99","6mil+ vendas","https://s.shopee.com.br/9V3gFwqtXF","https://down-bs-br.img.susercontent.com/br-11134207-7r98o-m8k6ynton21d33.webp","calca jeans masculina roupa"],
+  ["Estilo","Máquina de Cortar Cabelo Dragão / Aparador de Barba sem Fio","20,98","80mil+ vendas","https://s.shopee.com.br/8fUZGPY8dT","https://down-bs-br.img.susercontent.com/br-11134207-820m9-mnqfxvmmdwjo82.webp","maquina cabelo barba aparador"],
+  ["Eletrônicos","Fone sem Fio Bluetooth com Cancelamento de Ruído","42,89","100mil+ vendas","https://s.shopee.com.br/3LT2ubnYo9","https://down-bs-br.img.susercontent.com/sg-11134201-7rffm-m4f5wo6pi7mjaa.webp","fone bluetooth sem fio"],
+  ["Eletrônicos","Fone sem Fio Bluetooth Compacto com Estojo","21,47","50mil+ vendas","https://s.shopee.com.br/20xfKAAZvU","https://down-bs-br.img.susercontent.com/br-11134207-820la-mltkawis4qo439.webp","fone bluetooth airdots"],
+  ["Acessórios","Copo Térmico 1200ml Inox com Alça e Canudo","52,99","1mil+ vendas","https://s.shopee.com.br/5VXXUabFwO","https://down-bs-br.img.susercontent.com/br-11134207-7r98o-m9fx32anh92x9e.webp","copo termico garrafa academia"],
+  ["Acessórios","Garrafa Inox Térmica com Capinha de Silicone","31,99","10mil+ vendas","https://s.shopee.com.br/qlhw1Aglt","https://down-bs-br.img.susercontent.com/br-11134207-820m5-mt00jk3e0eme7b.webp","garrafa termica agua"],
+  ["Acessórios","Jogo de Chave Catraca 40/46 Peças com Maleta","28,99","400mil+ vendas","https://s.shopee.com.br/8KrirnqWXu","https://down-bs-br.img.susercontent.com/br-11134207-820l9-mqt86n8incape7.webp","ferramentas chave catraca carro"]
+].map(([cat,name,price,sold,link,img,kw])=>({cat,name,price,sold,link,img,kw}));
+
+const norm = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const cats = ["Todos", ...new Set(P.map(p=>p.cat))];
+let cat = "Todos";
+const grid = document.getElementById("grid"), q = document.getElementById("q"),
+      chips = document.getElementById("chips"), empty = document.getElementById("empty");
+
+chips.innerHTML = cats.map(c=>`<button class="chip${c===cat?" on":""}" data-c="${c}">${c}</button>`).join("");
+chips.onclick = e => { const c = e.target.dataset.c; if(!c) return; cat = c;
+  chips.querySelectorAll(".chip").forEach(b=>b.classList.toggle("on", b.dataset.c===c)); render(); };
+q.oninput = render;
+
+function render(){
+  const t = norm(q.value.trim()).split(/\s+/).filter(Boolean);
+  const list = P.filter(p => (cat==="Todos"||p.cat===cat) &&
+    t.every(w => norm(p.name+" "+p.cat+" "+p.kw).includes(w)));
+  grid.innerHTML = list.map(p=>`
+    <a class="card" href="${p.link}" target="_blank" rel="noopener sponsored">
+      <div class="img"><img src="${p.img}" alt="${p.name}" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=this.src.replace('down-bs-br','down-zl-br')"><span class="tag">${p.cat}</span></div>
+      <div class="body">
+        <div class="name">${p.name}</div>
+        <div class="price">R$ ${p.price}</div>
+        <div class="sold">${p.sold}</div>
+        <div class="btn">Ver na Shopee</div>
+      </div>
+    </a>`).join("");
+  empty.style.display = list.length ? "none" : "block";
+}
+render();
+</script>
+</body>
+</html>
