@@ -1,0 +1,28 @@
+name: Baixar imagens
+on:
+  push:
+    paths: ['.github/workflows/imagens.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Baixar fotos dos produtos
+        run: |
+          mkdir -p video
+          B=https://down-bs-br.img.susercontent.com/file
+          curl -fsSL $B/br-11134207-7r98o-m53ehgko9nea53 -o video/chuteira.img
+          curl -fsSL $B/sg-11134201-825zq-mk2exqkfdx4z4b -o video/kit.img
+          curl -fsSL $B/br-11134207-81z1k-mfcnf6wqcp385f -o video/bola.img
+          curl -fsSL $B/br-11134207-820l8-ms0du9lcw8p1d3 -o video/creatina.img
+          ls -la video
+      - name: Salvar no repositorio
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add video
+          git commit -m 'Fotos para o video' || exit 0
+          git push
